@@ -1,0 +1,7 @@
+Запуск примеры (в папке со скриптом):
+
+бесконечно, пауза 5 сек:
+powershell -ExecutionPolicy Bypass -File .\get-faces.ps1
+
+200 фото, пауза 3 сек, раскладывать по датам:
+powershell -ExecutionPolicy Bypass -File .\get-faces.ps1 -Count 200 -IntervalSeconds 3 -DailyFolders
